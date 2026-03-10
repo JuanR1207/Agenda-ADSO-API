@@ -1,0 +1,36 @@
+{
+  "contactos": [
+    {
+      "id": "d432",
+      "nombre": "Juan Rendon",
+      "telefono": "3024613854",
+      "correo": "juanjo@gmail.com",
+      "empresa": "SENA",
+      "etiqueta": "Estudiante De ADSO"
+    },
+    {
+      "id": "2da5",
+      "nombre": "Adrian",
+      "telefono": "3127542513",
+      "correo": "petro@gmail.com",
+      "empresa": "Plasticos Truher",
+      "etiqueta": "Analista De Calidad"
+    },
+    {
+      "id": "e12a",
+      "nombre": "Karol Nicol",
+      "telefono": "3127598456",
+      "correo": "karoln@gmail.com",
+      "empresa": "SENA",
+      "etiqueta": "Estudiante De ADSO"
+    },
+    {
+      "id": "6be0",
+      "nombre": "Juan Roldan",
+      "telefono": "3503855582",
+      "correo": "juanroldansena@gmail.com",
+      "empresa": "Google",
+      "etiqueta": "Analista De Calidad"
+    }
+  ]
+}
